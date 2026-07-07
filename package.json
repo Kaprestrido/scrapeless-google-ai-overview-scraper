@@ -1,0 +1,9 @@
+{
+  "name": "scrapeless-google-ai-overview-scraper",
+  "private": true,
+  "type": "module",
+  "description": "Scrape Google AI Overview answers as structured JSON via the Scrapeless LLM Chat Scraper (scraper.overview).",
+  "scripts": {
+    "start": "node examples/google-ai-overview.mjs"
+  }
+}
